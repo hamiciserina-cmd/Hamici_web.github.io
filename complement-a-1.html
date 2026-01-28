@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8">
+		<meta name="description" content="explication méthode de représentation Complément à 1">
+		<title>Complément à 1</title>
+		<link rel="stylesheet"href="style.css">
+		<link rel="icon" type="image/png" href="ordinateur.webp">
+	</head>
+	<body>
+		<header>
+			<img src="illustration/logocy.png" alt="logo de la fac" width="200" class="center-img">
+			<nav>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="Signer grandeur.html">Signe-Grandeur</a></li>
+                <li><a href="Complement a 1.html">Complément à 1</a></li>
+                <li><a href="Complement a 2.html">Complément à 2</a></li>
+                <li><a href="Representation des reel.html">Nombres réels</a></li>
+            </ul>
+        </nav>
+		</header>
+		<main>
+<h1>Représentation Complément à 1</h1>
+	<section>			 
+   <p>Sur cette page, nous aborderons l'une des méthodes permettant de représenter les entiers signés :
+        la représentation en <strong>Complément à 1</strong>. Cette méthode est une évolution du codage
+        Signe-Grandeur et permet de simplifier certaines opérations arithmétiques tout en restant intuitive.</p>
+	</section>
+	<section>
+	<h2>Principe</h2>
+		<p>On note <em>(x)<sub>1cn</sub></em> la représentation en complément à 1 sur n bits de l'entier x.  
+        - Si x est un nombre positif, on lui assigne sa représentation binaire classique avec la condition
+          que le bit le plus à gauche (bit de poids fort) soit 0.  
+          Ainsi, on peut coder sur n bits les entiers positifs de 0 à 2<sup>n-1</sup> - 1.
+    </p>
+	<p>
+        - Si x est un nombre négatif, x = -y, alors sa représentation est obtenue en inversant **tous les bits**
+          de la représentation binaire de y (les 0 deviennent des 1 et les 1 deviennent des 0).  
+          Le bit de poids fort est donc 1 pour indiquer un nombre négatif.
+    </p>
+    <p>
+        En pratique, on obtient ainsi une inversion complète des bits du nombre positif correspondant.
+        Cette méthode permet de simplifier légèrement certaines opérations, mais elle présente les mêmes
+        inconvénients que Signe-Grandeur, notamment la **présence de deux zéros différents** : +0 et -0.
+    </p>
+	<section>
+	<h3>Intervalle de représentation</h3>
+	<p> L'intervalle des nombres représentables sur n bits en Complément à 1 est identique à celui de Signe-Grandeur :
+        <strong>[-(2<sup>n-1</sup>-1), 2<sup>n-1</sup>-1]</strong>.  
+        Par exemple, sur 4 bits, on peut représenter les entiers de <strong>-7 à +7</strong>.</p>
+     <table>
+         <caption>Représentation de tous les nombres sur 4 bits [-7,7]</caption>
+		<thead>
+        <tr>
+            <th>Décimal</th>
+            <th>Binaire (complément à 1)</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>0</td><td>0000</td></tr>
+        <tr><td>+1</td><td>0001</td></tr>
+        <tr><td>+2</td><td>0010</td></tr>
+        <tr><td>+3</td><td>0011</td></tr>
+        <tr><td>+4</td><td>0100</td></tr>
+        <tr><td>+5</td><td>0101</td></tr>
+        <tr><td>+6</td><td>0110</td></tr>
+        <tr><td>+7</td><td>0111</td></tr>
+        <tr><td>-0</td><td>1111</td></tr>
+        <tr><td>-1</td><td>1110</td></tr>
+        <tr><td>-2</td><td>1101</td></tr>
+        <tr><td>-3</td><td>1100</td></tr>
+        <tr><td>-4</td><td>1011</td></tr>
+        <tr><td>-5</td><td>1010</td></tr>
+        <tr><td>-6</td><td>1001</td></tr>
+        <tr><td>-7</td><td>1000</td></tr>
+    </tbody>
+</table>
+	</section>
+		</main>
+		<footer>
+		<span>
+     HAMICI-ADOUNSIBA
+    </span>
+    <span>
+     L2-I
+    </span>
+    <span>
+    2026
+    </span>
+		</footer>
+	</body>
+</html>

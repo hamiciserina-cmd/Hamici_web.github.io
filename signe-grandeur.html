@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8">
+		<meta name="description" content="explication méthode de représentation Signe-Grandeur">
+		<title>Signe-Grandeur</title>
+		<link rel="stylesheet"href="style.css">
+		<link rel="icon" type="image/png" href="ordinateur.webp">
+	</head>
+	<body>
+		<header>
+			<img src="illustration/logocy.png" alt="logo de la fac" width="200" class="center-img">
+			<nav>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="Signer grandeur.html">Signe-Grandeur</a></li>
+                <li><a href="Complement a 1.html">Complément à 1</a></li>
+                <li><a href="Complement a 2.html">Complément à 2</a></li>
+                <li><a href="Representation des reel.html">Nombres réels</a></li>
+            </ul>
+        </nav>
+		</header>
+		<main>
+			<h1>Représentation Signe-Grandeur</h1>
+			<section>
+		<h2>Mise en contexte</h2>
+ <p>Sur cette page, nous aborderons l'une des méthodes permettant de représenter les Entiers Signés : 
+   La représentation Signe-Grandeur.</p>
+ <h3>Codage de l'information</h3>
+	<p >Dans un ordinateur, l'information est codé en binaire, c'est-à-dire en base 2. Les chiffres binaires
+	ont appelés des bits. Un bit est donc soit un 0, soit un 1. Une information est représentée 
+	une séquence de bits. Une séquence de 8 bits est appelée un octet.</p>
+<h3>Représentation des nombres entiers en binaire</h3>
+	<p>Dans les ordinateurs, tous le nombres sont représentés par des nombres binaires d'une taille fixée.
+	Les entiers positifs sont representés par le codage “binaire pur non-signé” découlant directement
+	de la numération en binaire vue précédement.</p>
+			</section>
+	<section>
+	<h2>Principe</h2>
+	<p>Une idée simple pour représenter les entiers positifs et négatifs est de réserver un bit (celui de gauche)
+	pour coder le signe. Le bit de poids fort représente le signe : positif si 0 négatif si 1.
+	Supposons qu'on code sur 8 bits, 3 sera codée (00000011) et -3 sera codé (10000011).
+	Ce codage n'est en fait pas utilisé car il comporte de nombreux inconvénients.
+   D'abord, la présence de deux valeurs pour 0 (00000000) et -0 (10000000), ensuite, l'addition
+est compliquée : il faut examiner les signes, et faire une addition ou une soustraction selon les cas.</p>
+	</section>
+<section class="content-container">
+    <div class="main-text">
+	<h3>Intervalle</h3>
+<p>Son intervalle de représentation est <strong>[-2<sup>n-1</sup>+1, 2<sup>n-1</sup>-1]</strong>.</p>              
+	<table>
+		<caption>Représentation de tous les nombres sur 4 bits <strong> [-7,7] </strong></caption>	
+			<thead>
+        <tr>
+            <th>Décimal</th>
+            <th>Binaire (signe et grandeur)</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>0</td><td>0000</td></tr>
+        <tr><td>+1</td><td>0001</td></tr>
+        <tr><td>+2</td><td>0010</td></tr>
+        <tr><td>+3</td><td>0011</td></tr>
+        <tr><td>+4</td><td>0100</td></tr>
+        <tr><td>+5</td><td>0101</td></tr>
+        <tr><td>+6</td><td>0110</td></tr>
+        <tr><td>+7</td><td>0111</td></tr>
+        <tr><td>-0</td><td>1000</td></tr>
+        <tr><td>-1</td><td>1001</td></tr>
+        <tr><td>-2</td><td>1010</td></tr>
+        <tr><td>-3</td><td>1011</td></tr>
+        <tr><td>-4</td><td>1100</td></tr>
+        <tr><td>-5</td><td>1101</td></tr>
+        <tr><td>-6</td><td>1110</td></tr>
+        <tr><td>-7</td><td>1111</td></tr>
+    </tbody>
+</table>
+	</div>
+<aside>
+        <h3>À savoir</h3>
+        <p>
+            Même si la méthode Signe-Grandeur est facile à comprendre, elle n'est plus utilisée dans les
+            ordinateurs modernes pour coder les entiers signés. Les machines préfèrent le <strong>complément à 2</strong>,
+            qui élimine le problème du double zéro et simplifie les opérations arithmétiques.
+        </p>
+        <p>
+            Le Signe-Grandeur reste cependant très utile pour comprendre les concepts de représentation binaire
+            et la différence entre les méthodes de codage des nombres entiers.
+        </p>
+    </aside>
+</section>
+		</main>
+		<footer>
+		<span>
+     HAMICI-ADOUNSIBA
+    </span>
+    <span>
+     L2-I 
+    </span>
+    <span>
+     2026
+    </span>
+		</footer>
+	</body>
+</html>
